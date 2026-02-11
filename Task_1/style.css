@@ -1,0 +1,106 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f6ff;
+    color:#222;
+}
+
+/* NAVBAR */
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:15px 50px;
+    background:#1e1e2f;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+}
+
+header .logo{
+    color:white;
+}
+
+header nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+}
+
+/* HOME */
+.home{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:white;
+}
+
+.home span{
+    color:yellow;
+}
+
+.home button{
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+}
+
+/* SECTIONS */
+section{
+    padding:80px 10%;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#333;
+}
+
+/* SKILLS */
+.skills-box span{
+    display:inline-block;
+    padding:10px 15px;
+    margin:5px;
+    background:#ddd;
+    border-radius:5px;
+}
+
+/* PROJECTS */
+.project-card{
+    background:white;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:8px;
+}
+
+/* CONTACT */
+form input, form textarea{
+    width:100%;
+    padding:10px;
+    margin-bottom:10px;
+}
+
+form button{
+    padding:10px;
+    background:#667eea;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:15px;
+    background:#1e1e2f;
+    color:white;
+}
